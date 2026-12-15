@@ -15,6 +15,14 @@ short_description: ""
 image: /v1637606894/kartchners/SHIPPING_MAP_3_fcpoal.jpg
 meta_title: ""
 ---
+\*\*\*\*\*\*Christmas Shipping Orders Must Be in By No Later Than 12:00Pm Wednesday December 16th.......We Will Resume Shipping On Monday December 28th.\*\*\*\*\*\*\*\*\*\*\*\**
+
+
+
+
+
+
+
 All shipments are shipped Monday - Wednesday.
 
 If you place an order Thursday-Sunday, it will not be shipped out until the Monday.
